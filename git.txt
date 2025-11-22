@@ -1,2 +1,4 @@
 good morning
 hi hello!!
+bye 
+good bye
